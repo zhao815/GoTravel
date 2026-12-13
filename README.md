@@ -1,5 +1,7 @@
 # 去旅行 GoTravel
 
+> 📦 安装包下载：[Releases](https://github.com/zhao815/GoTravel/releases/latest)（装好可直接用，没配高德 Key 也能跑，地图页会提示）
+
 模仿十六番旅行、**无广告**的旅行 App：地图优先 + 点位挂帖子 + 用户自己组行程一键排顺路。原生 Kotlin 安卓实现（AGP 9.5.3 / Kotlin 2.2.10 / Gradle 9.9.3 / compileSdk 34 / minSdk 29）。
 
 ## 功能（v1）
