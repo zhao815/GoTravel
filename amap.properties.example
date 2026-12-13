@@ -1,0 +1,6 @@
+# 高德地图 Android 平台 Key（绑定包名 + 签名 SHA1）
+# 这个文件已被 .gitignore 忽略，不会进 GitHub。
+# 申请：https://lbs.amap.com/ 控制台 → 应用管理 → 创建应用 → 添加 Key → Android 平台
+# 包名填 com.gotravel.app；SHA1 用 keytool 或 .\gradlew.bat signingReport 查
+# 不填也能构建运行，只是地图页显示「地图未启用」
+AMAP_KEY=

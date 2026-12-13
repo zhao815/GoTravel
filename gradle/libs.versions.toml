@@ -1,0 +1,28 @@
+[versions]
+agp = "9.5.3"
+kotlin = "2.2.10"
+coreKtx = "1.12.0"
+appcompat = "1.6.1"
+activityKtx = "1.8.2"
+recyclerview = "1.3.2"
+material = "1.11.0"
+coroutines = "1.7.3"
+glide = "4.16.0"
+amap3dmap = "9.8.3"
+amapSearch = "9.7.1"
+junit = "4.13.2"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+androidx-activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "activityKtx" }
+androidx-recyclerview = { group = "androidx.recyclerview", name = "recyclerview", version.ref = "recyclerview" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
+glide = { group = "com.github.bumptech.glide", name = "glide", version.ref = "glide" }
+amap-map3d = { group = "com.amap.api", name = "3dmap", version.ref = "amap3dmap" }
+amap-search = { group = "com.amap.api", name = "search", version.ref = "amapSearch" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }

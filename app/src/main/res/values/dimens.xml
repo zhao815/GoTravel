@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <dimen name="text_h1">32sp</dimen>
+    <dimen name="text_h1_line">39sp</dimen>
+    <dimen name="text_h2">22sp</dimen>
+    <dimen name="text_h2_line">29sp</dimen>
+    <dimen name="text_h3">19sp</dimen>
+    <dimen name="text_h3_line">26sp</dimen>
+    <dimen name="text_title">17sp</dimen>
+    <dimen name="text_title_line">23sp</dimen>
+    <dimen name="text_body">16sp</dimen>
+    <dimen name="text_body_line">24sp</dimen>
+    <dimen name="text_callout">15sp</dimen>
+    <dimen name="text_callout_line">21sp</dimen>
+    <dimen name="text_caption">13sp</dimen>
+    <dimen name="text_caption_line">18sp</dimen>
+    <dimen name="text_micro">11sp</dimen>
+    <dimen name="text_button">16sp</dimen>
+    <dimen name="text_button_line">22sp</dimen>
+    <dimen name="text_section_header">12sp</dimen>
+
+    <dimen name="spacing_page">20dp</dimen>
+    <dimen name="spacing_card_padding">16dp</dimen>
+    <dimen name="spacing_card">12dp</dimen>
+    <dimen name="spacing_section">28dp</dimen>
+    <dimen name="spacing_chip">8dp</dimen>
+    <dimen name="spacing_tight">6dp</dimen>
+
+    <dimen name="chip_height">36dp</dimen>
+    <dimen name="list_item_height">44dp</dimen>
+    <dimen name="thumb_size">56dp</dimen>
+    <dimen name="thumb_large">64dp</dimen>
+    <dimen name="fab_size">56dp</dimen>
+    <dimen name="fab_small_size">40dp</dimen>
+    <dimen name="fab_gap">12dp</dimen>
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="touch_target">44dp</dimen>
+
+    <dimen name="radius_card">20dp</dimen>
+    <dimen name="radius_card_small">16dp</dimen>
+    <dimen name="radius_button">16dp</dimen>
+    <dimen name="radius_input">16dp</dimen>
+    <dimen name="radius_sheet">28dp</dimen>
+    <dimen name="radius_thumb">16dp</dimen>
+    <dimen name="radius_pill">999dp</dimen>
+
+    <dimen name="marker_size">34dp</dimen>
+    <dimen name="marker_radius">10dp</dimen>
+    <dimen name="marker_icon">18dp</dimen>
+    <dimen name="cluster_size">40dp</dimen>
+    <dimen name="badge_size">22dp</dimen>
+    <dimen name="route_width">6dp</dimen>
+    <dimen name="result_map_ratio">0.40</dimen>
+</resources>

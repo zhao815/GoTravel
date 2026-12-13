@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="@dimen/marker_size"
+    android:height="@dimen/marker_size"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <path
+        android:fillColor="@color/cat_food"
+        android:pathData="M6,2 h20 a4,4 0 0 1 4,4 v20 a4,4 0 0 1 -4,4 h-20 a4,4 0 0 1 -4,-4 v-20 a4,4 0 0 1 4,-4 Z" />
+    <path
+        android:fillColor="@color/colorMarkerIcon"
+        android:pathData="M9,13 h14 a7,7 0 0,1 -14,0 Z" />
+    <path
+        android:fillColor="@color/colorMarkerIcon"
+        android:pathData="M10,24 h12 v2 h-12 Z" />
+    <path
+        android:fillColor="@color/colorMarkerIcon"
+        android:pathData="M14,7 m-1.2,0 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0 Z" />
+    <path
+        android:fillColor="@color/colorMarkerIcon"
+        android:pathData="M19,9 m-1.2,0 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0 Z" />
+</vector>

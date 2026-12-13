@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.google.android.material.button.MaterialButton xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Widget.GoTravel.Button.Option"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:gravity="start|center_vertical"
+    android:minHeight="44dp"
+    android:textAllCaps="false"
+    android:textColor="@color/colorOnSurface"
+    android:textSize="@dimen/text_body"
+    app:backgroundTint="@color/colorSurfaceContainerLow"
+    app:cornerRadius="@dimen/radius_card_small" />

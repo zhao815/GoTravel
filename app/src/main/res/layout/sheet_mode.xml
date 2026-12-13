@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/spacing_page"
+        android:paddingTop="10dp"
+        android:paddingBottom="@dimen/spacing_page">
+
+        <View
+            android:layout_width="40dp"
+            android:layout_height="4dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="18dp"
+            android:background="@drawable/bg_grabber" />
+
+        <TextView
+            android:id="@+id/mode_sheet_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/mode_sheet_title"
+            android:textColor="@color/colorOnSurface"
+            android:textSize="@dimen/text_h2"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/mode_sheet_hint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/mode_sheet_hint"
+            android:textColor="@color/colorOnSurfaceVariant"
+            android:textSize="@dimen/text_caption" />
+
+        <LinearLayout
+            android:id="@+id/mode_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card_ios"
+            android:divider="@drawable/bg_divider_line"
+            android:orientation="vertical"
+            android:showDividers="middle" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/spacing_page"
+    android:paddingTop="@dimen/spacing_section"
+    android:paddingBottom="@dimen/spacing_section">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@drawable/bg_dashed" />
+
+    <TextView
+        android:id="@+id/lodging_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/colorOnSurfaceVariant"
+        android:textSize="@dimen/text_callout" />
+</LinearLayout>

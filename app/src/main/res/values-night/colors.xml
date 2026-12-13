@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <color name="colorPrimary">#FF9569</color>
+    <color name="colorPrimaryDeep">#FFB08C</color>
+    <color name="colorOnPrimary">#3A1608</color>
+    <color name="colorPrimaryContainer">#4C2415</color>
+    <color name="colorOnPrimaryContainer">#FFD8C6</color>
+    <color name="colorAccent">#FFC46B</color>
+    <color name="colorAccentSoft">#3B2A1B</color>
+    <color name="colorSuccess">#5FD3B2</color>
+
+    <color name="colorSurface">#15100D</color>
+    <color name="colorSurfaceContainerLow">#211913</color>
+    <color name="colorSurfaceContainer">#2C221B</color>
+    <color name="colorSurfaceContainerHigh">#372A21</color>
+    <color name="colorOutline">#3E3028</color>
+    <color name="colorOnSurface">#F7EDE6</color>
+    <color name="colorOnSurfaceVariant">#B9A99C</color>
+    <color name="colorError">#FF6B5E</color>
+    <color name="colorOnError">#2A0A06</color>
+    <color name="colorStar">#FFC46B</color>
+    <color name="colorWarning">#FFC46B</color>
+    <color name="colorDanger">#FF6B5E</color>
+    <color name="colorScrim">#66000000</color>
+    <color name="colorRipple">#33FF9569</color>
+    <color name="colorWarnSurface">#3A1D1A</color>
+    <color name="colorWarnStroke">#5A2A25</color>
+
+    <color name="sunsetStart">#FF9C6E</color>
+    <color name="sunsetMid">#F47848</color>
+    <color name="sunsetEnd">#D9502A</color>
+    <color name="sunsetSoftTop">#3A2418</color>
+    <color name="sunsetSoftBottom">#15100D</color>
+    <color name="scrimTop">#00000000</color>
+    <color name="scrimBottom">#CC0B0604</color>
+
+    <color name="iosBlue">#FF9569</color>
+    <color name="iosGreen">#5FD3B2</color>
+    <color name="iosOrange">#FFC46B</color>
+    <color name="iosRed">#FF6B5E</color>
+    <color name="iosIndigo">#A99AE0</color>
+    <color name="iosGray">#B9A99C</color>
+    <color name="iosGray2">#9C8B7E</color>
+    <color name="iosGray3">#6E5F55</color>
+    <color name="iosGray4">#564941</color>
+    <color name="iosGray5">#3E3028</color>
+    <color name="iosGray6">#15100D</color>
+    <color name="iosSeparator">#3E3028</color>
+    <color name="iosLabelSecondary">#B9A99C</color>
+    <color name="iosFill">#2C221B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="cat_sight">#FF9569</color>
+    <color name="cat_food">#FFC46B</color>
+    <color name="cat_park">#5FD3B2</color>
+    <color name="cat_hotel">#A99AE0</color>
+    <color name="cat_warn">#FF6B5E</color>
+    <color name="colorMarkerIcon">#1A1109</color>
+</resources>
